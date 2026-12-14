@@ -398,15 +398,15 @@ wheels = [
 
 [[package]]
 name = "pysail"
-version = "0.7.3"
+version = "0.8.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/2a/c1/0b4092200d2fa78c831bd36a0832840db47c8ad0ef3332da5f0eadb0ceeb/pysail-0.7.3.tar.gz", hash = "sha256:131aacfbf2c7bccc6b0a73417d37f65ffb5223ee8f9c176866f388da8cf73d69", size = 4793893, upload-time = "2026-10-30T14:37:35.674Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/fe/81/36d9c28e5eb025d565a5fbd6f6a278b775453dcf92c3201fb07703de52a1/pysail-0.8.0.tar.gz", hash = "sha256:5ab2ac51880d2ace17d573d24dedc4463cf7848abc058e540bc6f3d055ce42d2", size = 5569432, upload-time = "2026-12-08T13:23:01.39Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6e/4d/1151fcb6f8d60423ecdfd4f5ca3edcaa9b3166d06a1d53e1c08f452d645a/pysail-0.7.3-cp38-abi3-macosx_10_12_x86_64.whl", hash = "sha256:861168f9f5e35ebb98c905ed00e3212fbd4d20969e9fc04421a21bf947350538", size = 63850719, upload-time = "2026-10-30T14:37:18.043Z" },
-    { url = "https://files.pythonhosted.org/packages/d4/d2/734a30899d0048bfa1adb03991a6a448e4fe84f5bdf3b2fc8b41d570204e/pysail-0.7.3-cp38-abi3-macosx_11_0_arm64.whl", hash = "sha256:11600cfad30cfb9ae4edd43b1ca9985b019de37cf5821d6bb2275dbd7a5a48aa", size = 59255365, upload-time = "2026-10-30T14:37:21.746Z" },
-    { url = "https://files.pythonhosted.org/packages/98/31/8f97d69715e5c5dfcdc7ad06840ad23e85b971979fe9283f8c549c96dd9f/pysail-0.7.3-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:b9a308f8216b65c15f0e3666482ba602e962ec25408d42570a18b35f090dfdda", size = 65226634, upload-time = "2026-10-30T14:37:25.624Z" },
-    { url = "https://files.pythonhosted.org/packages/51/a2/b058755583d1060153d92803d374f4a02fdb1b32fa416c3c3ac92fa0e15d/pysail-0.7.3-cp38-abi3-manylinux_2_24_aarch64.whl", hash = "sha256:ad8a68232cca4cd96b70645a7d5a122b2ecdd5300a9335fd537793686b9000ef", size = 61653642, upload-time = "2026-10-30T14:37:29.33Z" },
-    { url = "https://files.pythonhosted.org/packages/c7/fa/2cd7e70f661a9b296f2f3521004d3c79244a6ad96760af3f6f77e6bf8e0e/pysail-0.7.3-cp38-abi3-win_amd64.whl", hash = "sha256:96fdc4357afb5f61e5883ed13ba1c96d00d966bca7b45beb0d15b40960fee11c", size = 71107587, upload-time = "2026-10-30T14:37:32.929Z" },
+    { url = "https://files.pythonhosted.org/packages/22/c9/c4382b0ef4baa1dd292215f0f9945b81b1ce27793c1d29dd30a90cca10df/pysail-0.8.0-cp38-abi3-macosx_10_12_x86_64.whl", hash = "sha256:0859e725fdfd1c3ce78f16b87d9b8c2c723d1aece3252cd30828db51a5cc488a", size = 74806903, upload-time = "2026-12-08T13:22:42.413Z" },
+    { url = "https://files.pythonhosted.org/packages/9b/fe/29d1236e520337e7c233063a30f31724417084f8777bf5fe8a4e780ceefb/pysail-0.8.0-cp38-abi3-macosx_11_0_arm64.whl", hash = "sha256:b8ccfcaeba79e23087269557d2bb14f384bd1c913fe248faebcc602132aba792", size = 68536623, upload-time = "2026-12-08T13:22:46.599Z" },
+    { url = "https://files.pythonhosted.org/packages/f0/fa/06983950f1b7605d0ec057bd2ced5a854365079bdbc9a5e53b4927fa372b/pysail-0.8.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:88e6b7bd7f86568db782ffd3099a5eb8c6b44f31139ebb808a3976ce2d101b38", size = 76134683, upload-time = "2026-12-08T13:22:50.679Z" },
+    { url = "https://files.pythonhosted.org/packages/fb/fc/2144ca63181f41ebf24dfa7afdaea29ade420ca7ae3ef5afe5a315e06e08/pysail-0.8.0-cp38-abi3-manylinux_2_24_aarch64.whl", hash = "sha256:80a0d5951e205352a541d0303b2bf7dc841c1fab989dfcc407e23537d8522894", size = 72024655, upload-time = "2026-12-08T13:22:55.207Z" },
+    { url = "https://files.pythonhosted.org/packages/03/e2/c6542ecdce8cbf2111ba5fba6002ab65588c32791cc9a92895ef99882b04/pysail-0.8.0-cp38-abi3-win_amd64.whl", hash = "sha256:d52274cbde63c226e4b1f8ea77eb30a3e9e593626b118b6d795d4b44e86d085e", size = 83824746, upload-time = "2026-12-08T13:22:58.472Z" },
 ]
 
 [[package]]
